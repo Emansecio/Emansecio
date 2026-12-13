@@ -5,7 +5,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://huggingface.co/Emansec"><strong>Hugging Face</strong></a> &nbsp;&middot;&nbsp; <a href="https://www.linkedin.com/in/thiagovelsa/"><strong>LinkedIn</strong></a> &nbsp;&middot;&nbsp; <a href="https://github.com/Emansecio"><strong>GitHub</strong></a> &nbsp;&middot;&nbsp; <a href="mailto:contato@emansec.io"><strong>Email</strong></a>
+  <a href="https://huggingface.co/Emansec"><strong>Hugging Face</strong></a> &nbsp;&middot;&nbsp; <a href="https://www.linkedin.com/in/thiagovelsa/"><strong>LinkedIn</strong></a> &nbsp;&middot;&nbsp; <a href="https://github.com/Emansecio"><strong>GitHub</strong></a> &nbsp;&middot;&nbsp; <a href="mailto:thiagoevs@gmail.com"><strong>Email</strong></a>
 </p>
 
 ```text
