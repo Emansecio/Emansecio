@@ -10,7 +10,7 @@
 
 ```text
 +------------------------------------------------------------------------------+
-|  SKETCHBOOK_08 // EMANSECIA · EMANSECIA LABS                      BR - UTC-3 |
+|  EMANSECIA // EMANSECIA LABS                                      BR - UTC-3 |
 +------------------------------------------------------------------------------+
 |  builder   ::  Thiago Emanuel (@Emansecio) · Founder @ Emansecia             |
 |  focus     ::  Native Systems, Local LLMs & AI Security                      |

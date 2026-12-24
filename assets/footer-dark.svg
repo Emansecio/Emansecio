@@ -1,19 +1,12 @@
-<svg width="860" height="64" viewBox="0 0 860 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect x="1" y="1" width="858" height="62" rx="4" fill="#161B22" stroke="#7EA6E0" stroke-opacity="0.24" stroke-width="1"/>
-  <!-- 8-bit corner ticks -->
-  <g shape-rendering="crispEdges">
-    <rect x="0" y="0" width="4" height="4" fill="#7EA6E0" fill-opacity="0.7"/>
-    <rect x="856" y="0" width="4" height="4" fill="#7EA6E0" fill-opacity="0.7"/>
-    <rect x="0" y="60" width="4" height="4" fill="#7EA6E0" fill-opacity="0.7"/>
-    <rect x="856" y="60" width="4" height="4" fill="#7EA6E0" fill-opacity="0.7"/>
-    <!-- tiny 8-bit wave accent -->
-    <rect x="28" y="31" width="4" height="2" fill="#7EA6E0" fill-opacity="0.65"/>
-    <rect x="32" y="29" width="4" height="2" fill="#7EA6E0" fill-opacity="0.65"/>
-    <rect x="36" y="31" width="4" height="2" fill="#7EA6E0" fill-opacity="0.65"/>
-    <rect x="40" y="33" width="4" height="2" fill="#7EA6E0" fill-opacity="0.65"/>
-    <rect x="44" y="31" width="4" height="2" fill="#7EA6E0" fill-opacity="0.65"/>
-    <rect x="52" y="31" width="2" height="2" fill="#E0A852"/>
+<svg width="860" height="60" viewBox="0 0 860 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.5" y="0.5" width="859" height="59" rx="2" fill="#0A0A0A" stroke="#EDEAE4" stroke-opacity="0.14" stroke-width="1"/>
+  <g transform="translate(20, 18) scale(0.78)">
+    <rect x="6" y="4" width="18" height="2.2" fill="#EDEAE4"/>
+    <rect x="6" y="9.5" width="12" height="2.2" fill="#EDEAE4" opacity="0.48"/>
+    <rect x="20" y="9.5" width="6" height="2.2" fill="#EDEAE4"/>
+    <rect x="6" y="15" width="15" height="2.2" fill="#EDEAE4" opacity="0.82"/>
+    <rect x="6" y="20.5" width="20" height="2.2" fill="#EDEAE4"/>
   </g>
-  <text x="68" y="36" fill="#EAE3D5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="0.06em">EMANSEC LABS · CRAFTED IN NIGHT PAPER &amp; 8-BIT INK</text>
-  <text x="832" y="36" text-anchor="end" fill="#748FB4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="0.08em">BR · REMOTE</text>
+  <text x="58" y="34" fill="#EDEAE4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="0.08em">EMANSECIA · EMANSECIA LABS · EMANSECIA.COM</text>
+  <text x="836" y="34" text-anchor="end" fill="#7B7770" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="0.10em">BR · REMOTE</text>
 </svg>
